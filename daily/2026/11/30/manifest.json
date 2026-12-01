@@ -1,0 +1,239 @@
+{
+  "schema_version": "1.0",
+  "snapshot_version": "public-c38209651b779819f3182669d08cb70001d750fe93d948cc462ff649aaae623f",
+  "date": "2026-11-30",
+  "published_at": "2026-11-30T12:30:54.278Z",
+  "source_collected_at": "2026-11-30T12:30:54.278Z",
+  "exported_at": "2026-11-30T12:30:54.278Z",
+  "sources": [
+    {
+      "model_id": "claude-fable-5-1",
+      "snapshot_version": "rel-d713d957-1796041847700",
+      "method_version": "folkbench-connectivity-v1",
+      "observed_window": "2026-11-29T13:00:00.000Z/2026-11-30T13:00:00.000Z",
+      "published_at": "2026-11-30T12:30:47.700Z",
+      "rows": 16
+    },
+    {
+      "model_id": "claude-fable-5-2",
+      "snapshot_version": "rel-c4366ec3-1796041850617",
+      "method_version": "folkbench-connectivity-v1",
+      "observed_window": "2026-11-29T13:00:00.000Z/2026-11-30T13:00:00.000Z",
+      "published_at": "2026-11-30T12:30:50.617Z",
+      "rows": 27
+    },
+    {
+      "model_id": "claude-haiku-5-5",
+      "snapshot_version": "rel-6d9a4c72-1796041853583",
+      "method_version": "folkbench-connectivity-v1",
+      "observed_window": "2026-11-29T13:00:00.000Z/2026-11-30T13:00:00.000Z",
+      "published_at": "2026-11-30T12:30:53.583Z",
+      "rows": 13
+    },
+    {
+      "model_id": "claude-opus-5",
+      "snapshot_version": "rel-761fe371-1796040168259",
+      "method_version": "folkbench-connectivity-v1",
+      "observed_window": "2026-11-29T13:00:00.000Z/2026-11-30T13:00:00.000Z",
+      "published_at": "2026-11-30T12:02:48.259Z",
+      "rows": 40
+    },
+    {
+      "model_id": "claude-opus-5-5",
+      "snapshot_version": "rel-11b550b8-1796040171402",
+      "method_version": "folkbench-connectivity-v1",
+      "observed_window": "2026-11-29T13:00:00.000Z/2026-11-30T13:00:00.000Z",
+      "published_at": "2026-11-30T12:02:51.402Z",
+      "rows": 20
+    },
+    {
+      "model_id": "claude-sonnet-5-5",
+      "snapshot_version": "rel-4f4d750a-1796040174501",
+      "method_version": "folkbench-connectivity-v1",
+      "observed_window": "2026-11-29T13:00:00.000Z/2026-11-30T13:00:00.000Z",
+      "published_at": "2026-11-30T12:02:54.501Z",
+      "rows": 29
+    },
+    {
+      "model_id": "deepseek-v4-1-flash",
+      "snapshot_version": "rel-7d86e3dc-1796040180319",
+      "method_version": "folkbench-connectivity-v1",
+      "observed_window": "2026-11-29T13:00:00.000Z/2026-11-30T13:00:00.000Z",
+      "published_at": "2026-11-30T12:03:00.319Z",
+      "rows": 19
+    },
+    {
+      "model_id": "gemini-3-8-flash",
+      "snapshot_version": "rel-45aa216a-1796040210293",
+      "method_version": "folkbench-connectivity-v1",
+      "observed_window": "2026-11-29T13:00:00.000Z/2026-11-30T13:00:00.000Z",
+      "published_at": "2026-11-30T12:03:30.293Z",
+      "rows": 36
+    },
+    {
+      "model_id": "gemini-4-argon",
+      "snapshot_version": "rel-17008a70-1796040213390",
+      "method_version": "folkbench-connectivity-v1",
+      "observed_window": "2026-11-29T13:00:00.000Z/2026-11-30T13:00:00.000Z",
+      "published_at": "2026-11-30T12:03:33.390Z",
+      "rows": 35
+    },
+    {
+      "model_id": "gemini-4-carbon",
+      "snapshot_version": "rel-a0d15a8a-1795802635610",
+      "method_version": "folkbench-connectivity-v1",
+      "observed_window": "2026-11-29T13:00:00.000Z/2026-11-30T13:00:00.000Z",
+      "published_at": "2026-11-27T18:03:55.610Z",
+      "rows": 33
+    },
+    {
+      "model_id": "gemini-4-hydrogen",
+      "snapshot_version": "rel-a44344e0-1795975438561",
+      "method_version": "folkbench-connectivity-v1",
+      "observed_window": "2026-11-29T13:00:00.000Z/2026-11-30T13:00:00.000Z",
+      "published_at": "2026-11-29T18:03:58.561Z",
+      "rows": 14
+    },
+    {
+      "model_id": "gemini-4-neon",
+      "snapshot_version": "rel-8ca3d4a3-1795975441037",
+      "method_version": "folkbench-connectivity-v1",
+      "observed_window": "catalog-only catalog a5ad96de71ec3ec9",
+      "published_at": "2026-11-29T18:04:01.037Z",
+      "rows": 34
+    },
+    {
+      "model_id": "glm-5-3",
+      "snapshot_version": "rel-1a2053c5-1796040183435",
+      "method_version": "folkbench-connectivity-v1",
+      "observed_window": "2026-11-29T13:00:00.000Z/2026-11-30T13:00:00.000Z",
+      "published_at": "2026-11-30T12:03:03.435Z",
+      "rows": 19
+    },
+    {
+      "model_id": "gpt-5-6-terra",
+      "snapshot_version": "rel-25c5f500-1796040186504",
+      "method_version": "folkbench-connectivity-v1",
+      "observed_window": "2026-11-29T13:00:00.000Z/2026-11-30T13:00:00.000Z",
+      "published_at": "2026-11-30T12:03:06.504Z",
+      "rows": 24
+    },
+    {
+      "model_id": "gpt-6-1-sol",
+      "snapshot_version": "rel-5ee7d9c2-1796040195909",
+      "method_version": "folkbench-connectivity-v1",
+      "observed_window": "2026-11-29T13:00:00.000Z/2026-11-30T13:00:00.000Z",
+      "published_at": "2026-11-30T12:03:15.909Z",
+      "rows": 20
+    },
+    {
+      "model_id": "gpt-6-1-terra",
+      "snapshot_version": "rel-71450278-1796040201208",
+      "method_version": "folkbench-connectivity-v1",
+      "observed_window": "2026-11-29T13:00:00.000Z/2026-11-30T13:00:00.000Z",
+      "published_at": "2026-11-30T12:03:21.208Z",
+      "rows": 25
+    },
+    {
+      "model_id": "gpt-6-2-astra",
+      "snapshot_version": "rel-74d66712-1796040204277",
+      "method_version": "folkbench-connectivity-v1",
+      "observed_window": "2026-11-29T13:00:00.000Z/2026-11-30T13:00:00.000Z",
+      "published_at": "2026-11-30T12:03:24.277Z",
+      "rows": 27
+    },
+    {
+      "model_id": "gpt-6-2-sol",
+      "snapshot_version": "rel-8c430b51-1796040207240",
+      "method_version": "folkbench-connectivity-v1",
+      "observed_window": "2026-11-29T13:00:00.000Z/2026-11-30T13:00:00.000Z",
+      "published_at": "2026-11-30T12:03:27.240Z",
+      "rows": 29
+    },
+    {
+      "model_id": "gpt-6-astra",
+      "snapshot_version": "rel-71b9b464-1796040189625",
+      "method_version": "folkbench-connectivity-v1",
+      "observed_window": "2026-11-29T13:00:00.000Z/2026-11-30T13:00:00.000Z",
+      "published_at": "2026-11-30T12:03:09.625Z",
+      "rows": 22
+    },
+    {
+      "model_id": "grok-4-6",
+      "snapshot_version": "rel-0a9097aa-1796040222121",
+      "method_version": "folkbench-connectivity-v1",
+      "observed_window": "2026-11-29T13:00:00.000Z/2026-11-30T13:00:00.000Z",
+      "published_at": "2026-11-30T12:03:42.121Z",
+      "rows": 34
+    },
+    {
+      "model_id": "grok-4-7",
+      "snapshot_version": "rel-dfbb2c48-1796040225098",
+      "method_version": "folkbench-connectivity-v1",
+      "observed_window": "2026-11-29T13:00:00.000Z/2026-11-30T13:00:00.000Z",
+      "published_at": "2026-11-30T12:03:45.098Z",
+      "rows": 11
+    },
+    {
+      "model_id": "kimi-k3-1-pro",
+      "snapshot_version": "rel-e1d3b72f-1795889044743",
+      "method_version": "folkbench-connectivity-v1",
+      "observed_window": "2026-11-29T13:00:00.000Z/2026-11-30T13:00:00.000Z",
+      "published_at": "2026-11-28T18:04:04.743Z",
+      "rows": 20
+    },
+    {
+      "model_id": "qwen3-8-max",
+      "snapshot_version": "rel-d785b014-1796040229916",
+      "method_version": "folkbench-connectivity-v1",
+      "observed_window": "2026-11-29T13:00:00.000Z/2026-11-30T13:00:00.000Z",
+      "published_at": "2026-11-30T12:03:49.916Z",
+      "rows": 23
+    },
+    {
+      "model_id": "qwen4-max",
+      "snapshot_version": "rel-304cd2f3-1795889051496",
+      "method_version": "folkbench-connectivity-v1",
+      "observed_window": "catalog-only catalog 12239f7ac5204a0f",
+      "published_at": "2026-11-28T18:04:11.496Z",
+      "rows": 10
+    }
+  ],
+  "files": [
+    {
+      "path": "snapshot.json",
+      "sha256": "b32cd8140e93ae6b875d6cc89f4cf30af6727fe1eb0ba6cf4def968467495039",
+      "rows": 1
+    },
+    {
+      "path": "rankings.json",
+      "sha256": "4d1f8980bba0120297a0f2789f625130c52783eb6fe7f26f2f644ed03fbfa1aa",
+      "rows": 580
+    },
+    {
+      "path": "rankings.csv",
+      "sha256": "afc306549ed89e6032e03f041f7920e9dc5af5cfce33dd95f8303eab3cd8ecce",
+      "rows": 580
+    },
+    {
+      "path": "integrity.json",
+      "sha256": "1e1cff3615dfd3c15f54f46c814709aa365563e263675a81a5a87bfd70550eaf",
+      "rows": 387
+    },
+    {
+      "path": "integrity.csv",
+      "sha256": "67b7ce5589ac8588f3726717e16ee2db5317a2a6ddcf3550ca462f51bdb0719f",
+      "rows": 387
+    },
+    {
+      "path": "models.json",
+      "sha256": "635b8989a595f7531d7e7fc63bb0ec8bf544b0df396b7c01722e64554c6c3fa9",
+      "rows": 135
+    },
+    {
+      "path": "stations.json",
+      "sha256": "1f567235e9aaf2121443689abf7358e67a8017f9ee86eaf745a77c8e27177248",
+      "rows": 121
+    }
+  ]
+}
