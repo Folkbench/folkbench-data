@@ -6,7 +6,7 @@
     "vendor_name": "Anthropic",
     "family": "language",
     "status": "pending",
-    "station_count": 45,
+    "station_count": 46,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -82,7 +82,7 @@
     "vendor_name": "Anthropic",
     "family": "language",
     "status": "measured",
-    "station_count": 48,
+    "station_count": 50,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -101,7 +101,7 @@
     "vendor_name": "Anthropic",
     "family": "language",
     "status": "pending",
-    "station_count": 27,
+    "station_count": 25,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -120,7 +120,7 @@
     "vendor_name": "Anthropic",
     "family": "language",
     "status": "pending",
-    "station_count": 42,
+    "station_count": 43,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -158,7 +158,7 @@
     "vendor_name": "Anthropic",
     "family": "language",
     "status": "pending",
-    "station_count": 46,
+    "station_count": 47,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -177,7 +177,7 @@
     "vendor_name": "Anthropic",
     "family": "language",
     "status": "measured",
-    "station_count": 46,
+    "station_count": 47,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -196,7 +196,7 @@
     "vendor_name": "Anthropic",
     "family": "language",
     "status": "measured",
-    "station_count": 61,
+    "station_count": 63,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -234,7 +234,7 @@
     "vendor_name": "Anthropic",
     "family": "language",
     "status": "pending",
-    "station_count": 41,
+    "station_count": 42,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -253,7 +253,7 @@
     "vendor_name": "Anthropic",
     "family": "language",
     "status": "pending",
-    "station_count": 45,
+    "station_count": 46,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -272,7 +272,7 @@
     "vendor_name": "Anthropic",
     "family": "language",
     "status": "measured",
-    "station_count": 55,
+    "station_count": 58,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -291,7 +291,7 @@
     "vendor_name": "DeepSeek",
     "family": "language",
     "status": "measured",
-    "station_count": 50,
+    "station_count": 51,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -329,7 +329,7 @@
     "vendor_name": "DeepSeek",
     "family": "language",
     "status": "pending",
-    "station_count": 21,
+    "station_count": 22,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -348,7 +348,7 @@
     "vendor_name": "DeepSeek",
     "family": "language",
     "status": "pending",
-    "station_count": 5,
+    "station_count": 7,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -367,7 +367,7 @@
     "vendor_name": "DeepSeek",
     "family": "language",
     "status": "pending",
-    "station_count": 37,
+    "station_count": 38,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -386,7 +386,7 @@
     "vendor_name": "DeepSeek",
     "family": "language",
     "status": "pending",
-    "station_count": 20,
+    "station_count": 21,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -455,7 +455,7 @@
     "vendor_name": "Google Gemini",
     "family": "language",
     "status": "pending",
-    "station_count": 11,
+    "station_count": 10,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -484,7 +484,7 @@
     "vendor_name": "Google Gemini",
     "family": "language",
     "status": "pending",
-    "station_count": 6,
+    "station_count": 5,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -522,7 +522,7 @@
     "vendor_name": "Google Gemini",
     "family": "image",
     "status": "pending",
-    "station_count": 18,
+    "station_count": 17,
     "official_price": null
   },
   {
@@ -571,7 +571,7 @@
     "vendor_name": "Google Gemini",
     "family": "language",
     "status": "pending",
-    "station_count": 20,
+    "station_count": 19,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -590,7 +590,7 @@
     "vendor_name": "Google Gemini",
     "family": "language",
     "status": "pending",
-    "station_count": 25,
+    "station_count": 24,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -609,7 +609,7 @@
     "vendor_name": "Google Gemini",
     "family": "language",
     "status": "pending",
-    "station_count": 23,
+    "station_count": 22,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -647,7 +647,7 @@
     "vendor_name": "Google Gemini",
     "family": "language",
     "status": "pending",
-    "station_count": 10,
+    "station_count": 7,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -705,7 +705,7 @@
     "vendor_name": "Google Gemini",
     "family": "language",
     "status": "measured",
-    "station_count": 32,
+    "station_count": 29,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -724,7 +724,7 @@
     "vendor_name": "Google Gemini",
     "family": "language",
     "status": "measured",
-    "station_count": 42,
+    "station_count": 43,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -743,7 +743,7 @@
     "vendor_name": "Google Gemini",
     "family": "language",
     "status": "measured",
-    "station_count": 41,
+    "station_count": 43,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -762,7 +762,7 @@
     "vendor_name": "Google Gemini",
     "family": "language",
     "status": "measured",
-    "station_count": 42,
+    "station_count": 45,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -857,7 +857,7 @@
     "vendor_name": "Zhipu GLM",
     "family": "language",
     "status": "measured",
-    "station_count": 35,
+    "station_count": 36,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -914,7 +914,7 @@
     "vendor_name": "OpenAI",
     "family": "language",
     "status": "pending",
-    "station_count": 6,
+    "station_count": 7,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -933,7 +933,7 @@
     "vendor_name": "OpenAI",
     "family": "language",
     "status": "pending",
-    "station_count": 6,
+    "station_count": 7,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -990,7 +990,7 @@
     "vendor_name": "OpenAI",
     "family": "language",
     "status": "pending",
-    "station_count": 6,
+    "station_count": 7,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -1047,7 +1047,7 @@
     "vendor_name": "OpenAI",
     "family": "language",
     "status": "pending",
-    "station_count": 7,
+    "station_count": 8,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -1066,7 +1066,7 @@
     "vendor_name": "OpenAI",
     "family": "language",
     "status": "pending",
-    "station_count": 12,
+    "station_count": 11,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -1123,7 +1123,7 @@
     "vendor_name": "OpenAI",
     "family": "language",
     "status": "pending",
-    "station_count": 17,
+    "station_count": 16,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -1142,7 +1142,7 @@
     "vendor_name": "OpenAI",
     "family": "language",
     "status": "pending",
-    "station_count": 27,
+    "station_count": 29,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -1161,7 +1161,7 @@
     "vendor_name": "OpenAI",
     "family": "language",
     "status": "pending",
-    "station_count": 47,
+    "station_count": 48,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -1180,7 +1180,7 @@
     "vendor_name": "OpenAI",
     "family": "language",
     "status": "measured",
-    "station_count": 45,
+    "station_count": 46,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -1199,7 +1199,7 @@
     "vendor_name": "OpenAI",
     "family": "language",
     "status": "pending",
-    "station_count": 5,
+    "station_count": 6,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -1218,7 +1218,7 @@
     "vendor_name": "OpenAI",
     "family": "language",
     "status": "pending",
-    "station_count": 6,
+    "station_count": 7,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -1237,7 +1237,7 @@
     "vendor_name": "OpenAI",
     "family": "language",
     "status": "measured",
-    "station_count": 58,
+    "station_count": 59,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -1256,7 +1256,7 @@
     "vendor_name": "OpenAI",
     "family": "language",
     "status": "measured",
-    "station_count": 47,
+    "station_count": 50,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -1275,7 +1275,7 @@
     "vendor_name": "OpenAI",
     "family": "language",
     "status": "measured",
-    "station_count": 55,
+    "station_count": 56,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -1294,7 +1294,7 @@
     "vendor_name": "OpenAI",
     "family": "language",
     "status": "measured",
-    "station_count": 56,
+    "station_count": 57,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -1313,7 +1313,7 @@
     "vendor_name": "OpenAI",
     "family": "language",
     "status": "measured",
-    "station_count": 59,
+    "station_count": 60,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -1332,7 +1332,7 @@
     "vendor_name": "OpenAI",
     "family": "language",
     "status": "measured",
-    "station_count": 52,
+    "station_count": 54,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -1351,7 +1351,7 @@
     "vendor_name": "OpenAI",
     "family": "image",
     "status": "pending",
-    "station_count": 8,
+    "station_count": 7,
     "official_price": null
   },
   {
@@ -1371,7 +1371,7 @@
     "vendor_name": "OpenAI",
     "family": "image",
     "status": "pending",
-    "station_count": 37,
+    "station_count": 38,
     "official_price": null
   },
   {
@@ -1477,7 +1477,7 @@
     "vendor_name": "xAI Grok",
     "family": "image",
     "status": "pending",
-    "station_count": 8,
+    "station_count": 11,
     "official_price": null
   },
   {
@@ -1875,7 +1875,7 @@
     "vendor_name": "OpenAI",
     "family": "language",
     "status": "pending",
-    "station_count": 5,
+    "station_count": 6,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -2027,7 +2027,7 @@
     "vendor_name": "Alibaba Qwen",
     "family": "language",
     "status": "measured",
-    "station_count": 14,
+    "station_count": 15,
     "official_price": {
       "currency": "USD",
       "unit": "per_1m_tokens",
@@ -2076,7 +2076,7 @@
     "vendor_name": "ByteDance",
     "family": "video",
     "status": "pending",
-    "station_count": 6,
+    "station_count": 5,
     "official_price": null
   },
   {
@@ -2146,7 +2146,7 @@
     "vendor_name": "Alibaba Qwen",
     "family": "video",
     "status": "pending",
-    "station_count": 9,
+    "station_count": 8,
     "official_price": null
   },
   {

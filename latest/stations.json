@@ -1003,6 +1003,23 @@
     "refund": "unspecified"
   },
   {
+    "slug": "lingqu",
+    "name": "灵渠AI网关",
+    "profile_url": "https://folkbench.com/services/lingqu",
+    "listing_status": "tested",
+    "measurement_status": "source_tagged",
+    "first_listed_at": null,
+    "data_security_level": 0,
+    "data_security_validity": "not_verified",
+    "checked_at": null,
+    "subject_present": "no",
+    "domestic_payment": "yes",
+    "overseas_payment": "yes",
+    "invoice": "unspecified",
+    "customer_service": "yes",
+    "refund": "supported"
+  },
+  {
     "slug": "lingsuan-si",
     "name": "灵算",
     "profile_url": "https://folkbench.com/services/lingsuan-si",
